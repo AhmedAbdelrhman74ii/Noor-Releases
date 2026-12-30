@@ -8,11 +8,11 @@
 
 ### 📥 التحميل المباشر (Direct Download)
 
-[![Download Noor v1.3.0](https://img.shields.io/badge/Download_APK-v1.3.0_(14.8_MB_Offline)-C9A24B?style=for-the-badge&logo=android&logoColor=121316)](https://github.com/AhmedAbdelrhman74ii/Noor-Releases/releases/download/v1.3.0/Noor-v1.3.0-release.apk)
+[![Download Noor v1.3.0](https://img.shields.io/badge/Download_APK-v1.3.0_(14.8_MB_Offline)-C9A24B?style=for-the-badge&logo=android&logoColor=121316)](https://github.com/AhmedAbdelrhman74ii/Noor-Releases/raw/v1.3.0/downloads/Noor-v1.3.0-release.apk)
 
 | النسخة / Build | الأجهزة المدعومة / Compatibility | الحجم / Size | الرابط المباشر / Link |
 |---|---|---|---|
-| **Noor-v1.3.0-release.apk** | جميع هواتف أندرويد (Android 8.0+ · API 26–36 · 16 KB page-aligned) | 14.8 MB | [GitHub Release](https://github.com/AhmedAbdelrhman74ii/Noor-Releases/releases/download/v1.3.0/Noor-v1.3.0-release.apk) · [رابط احتياطي (Raw)](https://github.com/AhmedAbdelrhman74ii/Noor-Releases/raw/v1.3.0/downloads/Noor-v1.3.0-release.apk) |
+| **Noor-v1.3.0-release.apk** | جميع هواتف أندرويد (Android 8.0+ · API 26–36 · 16 KB page-aligned) | 14.8 MB | [تحميل مباشر / Download APK](https://github.com/AhmedAbdelrhman74ii/Noor-Releases/raw/v1.3.0/downloads/Noor-v1.3.0-release.apk) |
 
 ---
 
@@ -54,7 +54,9 @@
 ---
 
 ### 🌐 صفحات الويب (Web & Privacy Policy)
-توجد ملفات صفحة التعريف (`index.html`) وسياسة الخصوصية (`privacy.html`) وملصق المسجد القابل للطباعة (`mosque-poster-qr.html`) داخل مجلد `docs/`.
+- **الصفحة الرئيسية:** [https://ahmedabdelrhman74ii.github.io/Noor-Releases/](https://ahmedabdelrhman74ii.github.io/Noor-Releases/)
+- **سياسة الخصوصية:** [https://ahmedabdelrhman74ii.github.io/Noor-Releases/privacy.html](https://ahmedabdelrhman74ii.github.io/Noor-Releases/privacy.html)
+- **ملصق المسجد (QR):** [https://ahmedabdelrhman74ii.github.io/Noor-Releases/mosque-poster-qr.html](https://ahmedabdelrhman74ii.github.io/Noor-Releases/mosque-poster-qr.html)
 
 ---
 
