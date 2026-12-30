@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ملصق المسجد — تحميل تطبيق نور</title>
+  <style>
+    :root {
+      --bg: #121316;
+      --card: #1a1c21;
+      --gold: #c9a24b;
+      --text: #f2efe9;
+      --muted: #b4b0a6;
+    }
+    body.ivory {
+      --bg: #f7f4ec;
+      --card: #ffffff;
+      --gold: #8f6f28;
+      --text: #1c1b18;
+      --muted: #5c584e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px;
+      text-align: center;
+    }
+    .toolbar {
+      max-width: 680px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .toolbar button {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1.5px solid var(--gold);
+      background: var(--card);
+      color: var(--gold);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .poster {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 3px solid var(--gold);
+      border-radius: 180px 180px 18px 18px;
+      padding: 46px 32px 34px;
+    }
+    h1 { color: var(--gold); font-size: 2.35rem; margin: 12px 0 6px; }
+    .sub { font-size: 1.15rem; font-weight: 700; margin-bottom: 18px; }
+    .features {
+      text-align: right;
+      max-width: 460px;
+      margin: 0 auto 24px;
+      font-size: 1.05rem;
+      line-height: 1.9;
+    }
+    .qr-box {
+      width: 220px;
+      height: 220px;
+      margin: 0 auto 16px;
+      border: 2px dashed var(--gold);
+      border-radius: 12px;
+      background: #ffffff;
+      color: #1c1b18;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    .hint { color: var(--muted); font-size: 0.92rem; margin-bottom: 18px; }
+    .waqf {
+      border-top: 1px solid var(--gold);
+      padding-top: 14px;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1rem;
+    }
+    @media print {
+      .toolbar { display: none; }
+      body { background: #ffffff; padding: 0; }
+      .poster { border-width: 2px; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" onclick="document.body.classList.toggle('ivory')">تبديل للون العاجي الموفّر للحبر</button>
+    <button type="button" onclick="window.print()">طباعة الملصق (A4 / A5)</button>
+  </div>
+  <div class="poster">
+    <svg width="72" height="72" viewBox="0 0 108 108" aria-label="شعار تطبيق نور">
+      <rect width="108" height="108" rx="24" fill="none" stroke="currentColor" stroke-width="4" style="color: var(--gold)"/>
+      <path d="M54 22 L60 37 L75 43 L60 49 L54 64 L48 49 L33 43 L48 37 Z" style="fill: var(--gold)"/>
+      <path d="M32 76 Q54 63 76 76" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" style="color: var(--gold)"/>
+    </svg>
+    <h1>تطبيق «نور»</h1>
+    <p class="sub">قرآن • تفسير بالعامية • أذان • بدون إعلانات</p>
+    <ul class="features">
+      <li>✓ مصحف كامل وتفسير ٣٠ جزء بالعامية المصرية بدون نت</li>
+      <li>✓ أذان مضمون + أذان الفجر الخاص + إمساكية رمضان</li>
+      <li>✓ وضع مبسّط لكبار السن بـ ٤ أزرار كبيرة بالعربي الصافي</li>
+      <li>✓ مجاني بالكامل — بدون إعلانات ولا اشتراكات ولا حساب</li>
+    </ul>
+    <div class="qr-box">
+      ضع صورة رمز الاستجابة السريع (QR Code) لرابط تحميل تطبيق نور على Google Play أو صفحة الويب هنا
+    </div>
+    <p class="hint">وجّه كاميرا هاتفك نحو الرمز للتحميل المباشر (للأندرويد — حجمه ١٥ ميجا تقريباً)</p>
+    <p class="waqf">هذا التطبيق وقفٌ لوجه الله تعالى، ورحمةً عن أموات المسلمين وشهداء فلسطين الحرة</p>
+  </div>
+</body>
+</html>

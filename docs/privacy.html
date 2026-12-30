@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية — تطبيق نور (Noor Privacy Policy)</title>
+  <style>
+    :root {
+      --bg: #121316;
+      --surface: #1a1c21;
+      --gold: #c9a24b;
+      --gold-soft: #e0bd6b;
+      --text: #f2efe9;
+      --muted: #b4b0a6;
+      --border: rgba(201, 162, 75, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      padding-bottom: 40px;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 24px 20px; }
+    a { color: var(--gold-soft); text-decoration: none; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      margin-top: 18px;
+    }
+    h1 { color: var(--gold); font-size: 1.9rem; margin-bottom: 6px; }
+    h2 { color: var(--gold-soft); font-size: 1.2rem; margin: 18px 0 8px; }
+    p, li { color: var(--text); font-size: 0.96rem; margin-bottom: 8px; }
+    ul { padding-right: 22px; }
+    .en { direction: ltr; text-align: left; }
+    .en ul { padding-right: 0; padding-left: 22px; }
+    .muted { color: var(--muted); font-size: 0.88rem; }
+    .waqf { color: var(--gold-soft); font-weight: 700; text-align: center; margin-top: 24px; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.9rem; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; vertical-align: top; }
+    th { background: rgba(201, 162, 75, 0.14); color: var(--gold-soft); text-align: right; }
+    .en th { text-align: left; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p><a href="index.html">← العودة إلى الصفحة الرئيسية لتطبيق نور</a></p>
+    <h1>سياسة الخصوصية — تطبيق نور (Noor)</h1>
+    <p class="muted">آخر تحديث: ٢٩ ديسمبر ٢٠٢٦ &bull; معرّف التطبيق: <code>com.hubcontrol.noor</code></p>
+
+    <div class="card">
+      <h2>١) ملخص الخصوصية (بالعربية)</h2>
+      <p>
+        تطبيق <strong>نور (Noor)</strong> تطبيق إسلامي مجاني بالكامل (وقف لوجه الله تعالى)، خالٍ من الإعلانات والاشتراكات والتتبع والحسابات.
+        <strong>نحن لا نجمع أو نخزّن أو نبيع أو نشارك أي بيانات شخصية للمستخدمين مع أي طرف ثالث.</strong>
+      </p>
+      <ul>
+        <li>جميع بياناتك (آخر موضع قراءة، العلامات، الختمات، الملاحظات القرآنية، بيانات وضع العذر الشرعي، سجل الذكر والتسبيح) تُحفظ <strong>محلياً على جهازك فقط</strong>.</li>
+        <li>الملاحظات القرآنية الشخصية تدعم التشفير المحلي <strong>AES-256-GCM</strong> مع قفل البصمة الاختياري.</li>
+        <li>مشاركة ختمة العيلة تتم يدوياً عبر كود نصي بدون أي خوادم خارجية.</li>
+        <li>لا يتضمن التطبيق أي إعلانات أو أدوات تحليل أو تتبع (Analytics / Crash SDKs).</li>
+      </ul>
+
+      <h2>٢) الصلاحيات الاختيارية ولماذا يطلبها التطبيق</h2>
+      <table>
+        <thead>
+          <tr><th>الصلاحية</th><th>الاستخدام داخل التطبيق</th><th>إلزامية؟</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>POST_NOTIFICATIONS</code></td><td>إرسال تنبيهات الأذان ومواعيد الصلاة والتذكيرات التي يفعّلها المستخدم.</td><td>اختيارية</td></tr>
+          <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>ضبط وقت الأذان في الدقيقة الصحيحة (مع وضع بديل تلقائي إن لم تُمنح).</td><td>اختيارية</td></tr>
+          <tr><td><code>USE_FULL_SCREEN_INTENT</code></td><td>إظهار شاشة الأذان والتحكم في الصوت فوق شاشة القفل فقط وقت دخول الصلاة عند تفعيل الخيار.</td><td>اختيارية</td></tr>
+          <tr><td><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>تشغيل صوت الأذان وتلاوات القرآن الكريم في الخلفية بوضوح.</td><td>عند التشغيل</td></tr>
+          <tr><td><code>ACCESS_COARSE_LOCATION</code></td><td>تحديد المدينة التقريبي بضغطة زر لحساب المواقيت والقبلة محلياً فقط — لا يُرسل لأي خادم.</td><td>اختيارية تماماً</td></tr>
+          <tr><td><code>READ_CALENDAR</code></td><td>ميزة اختيارية (مطفأة افتراضياً) لكتم الأذان تلقائياً أثناء الاجتماعات على جهازك فقط دون قراءة أو إرسال محتوى التقويم.</td><td>اختيارية تماماً</td></tr>
+          <tr><td><code>ACCESS_NOTIFICATION_POLICY</code></td><td>تفعيل وضع عدم الإزعاج تلقائياً وقت الصلاة عند تفعيل المستخدم لهذا الخيار.</td><td>اختيارية</td></tr>
+          <tr><td><code>USE_BIOMETRIC</code></td><td>قفل مفكرة الآيات الشخصية ببصمة الجهاز.</td><td>اختيارية</td></tr>
+          <tr><td><code>INTERNET</code></td><td>عند طلب المستخدم فقط لتنزيل تلاوات صوتية أو تفاسير إضافية أو البحث المباشر في الأحاديث.</td><td>اختيارية للأساسيات</td></tr>
+        </tbody>
+      </table>
+
+      <h2>٣) حذف البيانات والتواصل</h2>
+      <p>
+        بما أن جميع البيانات مخزّنة محلياً على هاتفك فقط، يمكنك حذفها بالكامل في أي وقت عبر مسح بيانات التطبيق من إعدادات أندرويد أو إزالة تثبيت التطبيق.
+      </p>
+      <p>للاستفسارات: <a href="mailto:a7medmo7me@gmail.com">a7medmo7me@gmail.com</a></p>
+    </div>
+
+    <div class="card en">
+      <h2>Privacy Policy (English — Google Play Reference)</h2>
+      <p class="muted">Last updated: December 29, 2026 &bull; Package name: <code>com.hubcontrol.noor</code></p>
+      <p>
+        <strong>Noor</strong> is a completely free, ad-free, subscription-free, account-free, offline-first Islamic Android companion dedicated as a charitable endowment (waqf).
+        <strong>Noor does not collect, transmit, sell, or share any personal data with third parties.</strong>
+      </p>
+      <ul>
+        <li>All user data (bookmarks, reading position, khatmah plans, tasbeeh logs, private ayah reflections, and optional excused-mode tracking) stays strictly on-device.</li>
+        <li>Personal Ayah Journal entries support local <strong>AES-256-GCM</strong> encryption and optional biometric lock.</li>
+        <li>Zero analytics SDKs, zero advertising SDKs, zero cloud accounts, and zero trackers.</li>
+        <li>Android backup (<code>allowBackup</code>) is disabled to prevent unintended cloud leakage of private notes.</li>
+      </ul>
+      <table>
+        <thead>
+          <tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>POST_NOTIFICATIONS</code></td><td>Delivers user-enabled prayer time alerts, Adhan notifications, and reminders.</td><td>Optional</td></tr>
+          <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Schedules prayer alarms on the exact minute with graceful inexact fallback.</td><td>Optional</td></tr>
+          <tr><td><code>USE_FULL_SCREEN_INTENT</code></td><td>Displays the lock-screen Adhan control screen when the phone is locked and full-screen Adhan is enabled.</td><td>Optional</td></tr>
+          <tr><td><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>Plays Adhan audio and Quran recitations reliably in the background.</td><td>When playing</td></tr>
+          <tr><td><code>ACCESS_COARSE_LOCATION</code></td><td>One-tap city-level lookup for offline prayer times and Qibla; coordinates stay on-device and are never sent to any server.</td><td>Optional (140+ offline cities included)</td></tr>
+          <tr><td><code>READ_CALENDAR</code></td><td>Opt-in Context-Aware Adhan (off by default) checks busy status locally during prayer times; calendar contents are never stored or transmitted.</td><td>Optional</td></tr>
+          <tr><td><code>ACCESS_NOTIFICATION_POLICY</code></td><td>Optional automatic Do Not Disturb during prayer times, restoring user settings afterward.</td><td>Optional</td></tr>
+          <tr><td><code>USE_BIOMETRIC</code></td><td>Optional local biometric lock for the Personal Ayah Journal.</td><td>Optional</td></tr>
+          <tr><td><code>INTERNET</code></td><td>Only used when the user explicitly downloads optional Quran audio, extra Tafsir books, or performs live Hadith verification.</td><td>Optional (core app works 100% offline)</td></tr>
+        </tbody>
+      </table>
+      <h2>Data Deletion &amp; Contact</h2>
+      <p>
+        All data lives exclusively on your device. Clearing app storage in Android Settings or uninstalling Noor permanently deletes all stored data.
+      </p>
+      <p>Contact: <a href="mailto:a7medmo7me@gmail.com">a7medmo7me@gmail.com</a></p>
+    </div>
+
+    <p class="waqf">هذا التطبيق وقفٌ لوجه الله تعالى، ورحمةً عن أموات المسلمين وشهداء فلسطين الحرة</p>
+  </div>
+</body>
+</html>

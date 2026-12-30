@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>نور — Noor | قرآن وتفسير بالعامية وأذان بدون إعلانات</title>
+  <meta name="description" content="تطبيق نور للأندرويد: قرآن كريم، تفسير الـ ٣٠ جزء بالعامية المصرية بدون نت، أذان موثوق مع أذان الفجر، إمساكية رمضان مصوّرة، ووضع كبار السن. مجاني وبدون إعلانات — وقف لوجه الله تعالى." />
+  <style>
+    :root {
+      --bg: #121316;
+      --surface: #1a1c21;
+      --surface-2: #22252c;
+      --gold: #c9a24b;
+      --gold-soft: #e0bd6b;
+      --text: #f2efe9;
+      --muted: #b4b0a6;
+      --border: rgba(201, 162, 75, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    a { color: var(--gold-soft); text-decoration: none; }
+    .container { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      background: rgba(18, 19, 22, 0.94);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.25rem; color: var(--gold); }
+    .nav-links { display: flex; gap: 18px; font-size: 0.95rem; }
+    .hero {
+      text-align: center;
+      padding: 58px 0 42px;
+      position: relative;
+    }
+    .arch-frame {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 160px 160px 18px 18px;
+      padding: 46px 26px 38px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .logo-wrap { display: inline-flex; margin-bottom: 14px; }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      color: var(--gold);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+    .tagline { font-size: 1.15rem; color: var(--text); margin-bottom: 14px; font-weight: 600; }
+    .hero-desc { color: var(--muted); max-width: 600px; margin: 0 auto 24px; font-size: 1.02rem; }
+    .badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+    .badge {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--gold-soft);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      border: 1.5px solid var(--gold);
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--gold); color: #121316; }
+    .btn-outline { background: transparent; color: var(--gold-soft); }
+    .checksum-note {
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      direction: ltr;
+      word-break: break-all;
+    }
+    section { padding: 40px 0; }
+    .section-title {
+      text-align: center;
+      color: var(--gold);
+      font-size: 1.55rem;
+      margin-bottom: 24px;
+      font-weight: 800;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h3 { color: var(--gold-soft); font-size: 1.1rem; margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .pledge {
+      background: var(--surface);
+      border: 1px solid var(--gold);
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+    }
+    .pledge h2 { color: var(--gold); margin-bottom: 10px; font-size: 1.3rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .waqf { color: var(--gold-soft); font-weight: 700; margin-bottom: 10px; font-size: 1.02rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 108 108" aria-hidden="true">
+          <rect width="108" height="108" rx="22" fill="#1a1c21" stroke="#c9a24b" stroke-width="3"/>
+          <path d="M54 20 L60 36 L76 42 L60 48 L54 64 L48 48 L32 42 L48 36 Z" fill="#c9a24b"/>
+          <path d="M32 76 Q54 62 76 76" fill="none" stroke="#c9a24b" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <span>نور • Noor</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#features">المميزات</a>
+        <a href="#privacy">الخصوصية</a>
+        <a href="privacy.html">سياسة الخصوصية</a>
+        <a href="mosque-poster-qr.html">ملصق المسجد (QR)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="arch-frame">
+        <div class="logo-wrap">
+          <svg width="78" height="78" viewBox="0 0 108 108" aria-label="شعار تطبيق نور">
+            <rect width="108" height="108" rx="24" fill="#121316" stroke="#c9a24b" stroke-width="3"/>
+            <path d="M24 88 L24 48 C24 28 38 18 54 14 C70 18 84 28 84 48 L84 88 Z" fill="none" stroke="#c9a24b" stroke-width="2.5"/>
+            <path d="M54 26 L59.5 39.5 L73 45 L59.5 50.5 L54 64 L48.5 50.5 L35 45 L48.5 39.5 Z" fill="#c9a24b"/>
+            <path d="M33 76 Q54 64 75 76" fill="none" stroke="#e0bd6b" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h1>نور — Noor</h1>
+        <p class="tagline">اقرأ. افهم. احفظ. تدبّر.</p>
+        <p class="hero-desc">
+          رفيقك الإسلامي الكامل للأندرويد بدون نت: قرآن كريم برواية حفص، تفسير الـ ٣٠ جزء بالعامية المصرية أوفلاين،
+          أذان مضمون مع أذان الفجر الخاص، إمساكية رمضان مصوّرة، ووضع مبسّط لكبار السن.
+        </p>
+        <div class="badges">
+          <span class="badge">مجاني بالكامل</span>
+          <span class="badge">بدون إعلانات</span>
+          <span class="badge">بدون حساب أو تتبع</span>
+          <span class="badge">حجم خفيف ~١٥ ميجا</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#download-play">تحميل من Google Play (قريباً)</a>
+          <a class="btn btn-outline" href="https://github.com/AhmedAbdelrhman74ii/Noor-Releases/releases/download/v1.3.0/Noor-v1.3.0-release.apk" rel="noopener">تحميل APK مباشر — v1.3.0</a>
+        </div>
+        <p class="checksum-note" id="download-apk">
+          Version: 1.3.0 (14.8 MB &bull; Android 8.0+ / Target API 36) &bull; Direct APK link: <a href="https://github.com/AhmedAbdelrhman74ii/Noor-Releases/releases/download/v1.3.0/Noor-v1.3.0-release.apk" rel="noopener">GitHub Releases (v1.3.0)</a> &bull; SHA-256: 8cc42315e8f5d6b98b4b6fae1d2b9e5c6b81a87f947333e410e68ba16190a5c2
+        </p>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2 class="section-title">لماذا يختار المسلمون تطبيق «نور»؟</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>تفسير الـ ٣٠ جزء بالعامية المصرية</h3>
+          <p>ميزة مدمجة بالكامل أوفلاين (سلسلة علاء عزت — ١,٧٤٣ مقطعاً) مع التفسير الميسّر، لتفهم معاني الآيات بسهولة ووضوح ودون تعقيد لغوي.</p>
+        </article>
+        <article class="card">
+          <h3>أذان موثوق + أذان الفجر الخاص</h3>
+          <p>٥ مؤذنين حقيقيين + أذان الفجر (الصلاة خيرٌ من النوم للشيخ مشاري العفاسي)، خيار «أذان» أو «مجرد إشعار فقط»، شاشة قفل ودعاء بعد الأذان، وفحص صحة الأذان.</p>
+        </article>
+        <article class="card">
+          <h3>إمساكية رمضان ١٤٤٨ مصوّرة</h3>
+          <p>ولّد صورة إمساكية كاملة لكل يوم في رمضان حسب محافظتك بالثيم الفحمي الذهبي أو العاجي الفاتح، وشاركها مباشرة على واتساب مع العيلة.</p>
+        </article>
+        <article class="card">
+          <h3>وضع كبار السن المبسّط</h3>
+          <p>٤ أزرار كبيرة بالعربي الصافي (الصلاة، المصحف، الأذكار، التفسير) بخط واضح وتباين عالٍ ليستفيد منه الآباء والأمهات بسهولة.</p>
+        </article>
+        <article class="card">
+          <h3>ختمة العيلة بدون سيرفر</h3>
+          <p>قسّم الأجزاء بين العيلة والأصحاب عبر كود واتساب محلي دون أي تسجيل دخول أو رفع بيانات لأي خادم خارجي.</p>
+        </article>
+        <article class="card">
+          <h3>الضحى، الثلث الأخير، ٤ ويدجتس</h3>
+          <p>حساب وقت الضحى ومنتصف الليل وبداية الثلث الأخير مع تذكير قيام الليل، ٤ ويدجتس للشاشة الرئيسية، والقبلة بالشمس والظل، والأحاديث وتتبع الرواة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <div class="pledge">
+        <h2>تعهد الخصوصية الكاملة</h2>
+        <p style="color: var(--muted); max-width: 720px; margin: 0 auto 14px;">
+          لا يجمع تطبيق نور أي بيانات شخصية، ولا يستخدم أي تحليلات أو إعلانات أو حسابات مستخدمين.
+          تُحفظ تفضيلاتك وختماتك وملاحظاتك القرآنية محلياً على جهازك فقط. ولا يُطلب اتصال بالإنترنت إلا عند تنزيل تلاوة أو تفسير إضافي اختيارياً.
+        </p>
+        <a class="btn btn-outline" href="privacy.html">اقرأ سياسة الخصوصية الكاملة</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="waqf">هذا التطبيق وقفٌ لوجه الله تعالى، ورحمةً عن أموات المسلمين وشهداء فلسطين الحرة</p>
+      <p>نور • Noor — اقرأ. افهم. احفظ. تدبّر. &bull; <a href="privacy.html">سياسة الخصوصية</a></p>
+    </div>
+  </footer>
+</body>
+</html>
